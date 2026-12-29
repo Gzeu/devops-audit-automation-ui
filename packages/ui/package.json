@@ -9,7 +9,7 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint src/**/*.{ts,tsx}"
+    "lint": "eslint --resolve-plugins-relative-to ../.. src/**/*.{ts,tsx}"
   },
   "peerDependencies": {
     "react": "^18.2.0",
