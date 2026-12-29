@@ -2,7 +2,7 @@ import { Router } from 'express';
 import { AuditService } from '../services/auditService.js';
 import { AuditRequest } from '../types/audit.js';
 
-const router = Router();
+const router: Router = Router();
 const auditService = new AuditService();
 
 // POST /api/audit/run
