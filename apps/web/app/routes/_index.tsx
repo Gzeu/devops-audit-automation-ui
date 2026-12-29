@@ -77,8 +77,8 @@ export default function Index() {
   const [projectPath, setProjectPath] = useState("/path/to/your/project");
   
   const isRunning = navigation.state === "submitting" || fetcher.state === "submitting";
-  const auditResult = fetcher.data?.result || null;
-  const error = fetcher.data?.error || null;
+  const auditResult = fetcher.data && "result" in fetcher.data ? fetcher.data.result : null;
+  const error = fetcher.data && "error" in fetcher.data ? fetcher.data.error : null;
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
